@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: enterprise-knowledge-assistant
+Version: 0.1.0
+Summary: A modular, citation-grounded knowledge assistant prototype.
+Requires-Python: >=3.11
+Requires-Dist: fastapi<1.0,>=0.110
+Requires-Dist: uvicorn[standard]<1.0,>=0.27
+Requires-Dist: pydantic-settings<3.0,>=2.2
+Requires-Dist: sqlalchemy<3.0,>=2.0
+Requires-Dist: psycopg[binary]<4.0,>=3.1
+Requires-Dist: pgvector<1.0,>=0.2.5
+Requires-Dist: httpx<1.0,>=0.27
+Requires-Dist: pymupdf<2.0,>=1.24
+Requires-Dist: python-docx<2.0,>=1.1
+Requires-Dist: beautifulsoup4<5.0,>=4.12
+Requires-Dist: sentence-transformers<6.0,>=2.6
+Requires-Dist: python-multipart<1.0,>=0.0.9
+Provides-Extra: ui
+Requires-Dist: streamlit<2.0,>=1.33; extra == "ui"
+Provides-Extra: dev
+Requires-Dist: pytest<9.0,>=8.0; extra == "dev"
+Requires-Dist: pytest-cov<7.0,>=5.0; extra == "dev"
+Requires-Dist: ruff<1.0,>=0.4; extra == "dev"

@@ -1,0 +1,8 @@
+{"id":"ops-hours","question":"When does the Lumen Archive intake desk open?","relevant_document":"operations.md","expected_evidence":"the intake desk opens at 08:30 local time","answerable":true}
+{"id":"ops-returns","question":"How long do I have to mail a returned loan kit?","relevant_document":"operations.md","expected_evidence":"within 21 calendar days of checkout","answerable":true}
+{"id":"product-capacity","question":"What is the capacity of the Emberline K-14 kettle?","relevant_document":"product.txt","expected_evidence":"holds 1.2 liters","answerable":true}
+{"id":"product-weight","question":"How much does the K-14 weigh?","relevant_document":"product.txt","expected_evidence":"weighs 0.9 kilograms","answerable":true}
+{"id":"support-hours","question":"On which days and hours is Morrow Support available?","relevant_document":"support.md","expected_evidence":"Tuesday through Saturday, from 09:00 to 17:00 UTC","answerable":true}
+{"id":"support-safety","question":"What code should I call after hours for a safety issue?","relevant_document":"support.md","expected_evidence":"call code 441","answerable":true}
+{"id":"unsupported-ceo","question":"Who is the chief executive of the Lumen Archive?","relevant_document":null,"expected_evidence":null,"answerable":false}
+{"id":"unsupported-launch","question":"On what date did the Emberline K-14 first launch?","relevant_document":null,"expected_evidence":null,"answerable":false}

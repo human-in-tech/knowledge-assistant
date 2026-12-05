@@ -1,0 +1,95 @@
+{
+  "evidence_recall_at_k": 1.0,
+  "mean_reciprocal_rank": 1.0,
+  "unsupported_retrieval_rate": 0.0,
+  "cases": 8,
+  "answerable_cases": 6,
+  "unsupported_cases": 2,
+  "case_results": [
+    {
+      "id": "ops-hours",
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1,
+      "retrieved_count": 1,
+      "answerable": true
+    },
+    {
+      "id": "ops-returns",
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1,
+      "retrieved_count": 1,
+      "answerable": true
+    },
+    {
+      "id": "product-capacity",
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1,
+      "retrieved_count": 1,
+      "answerable": true
+    },
+    {
+      "id": "product-weight",
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1,
+      "retrieved_count": 1,
+      "answerable": true
+    },
+    {
+      "id": "support-hours",
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1,
+      "retrieved_count": 1,
+      "answerable": true
+    },
+    {
+      "id": "support-safety",
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1,
+      "retrieved_count": 1,
+      "answerable": true
+    },
+    {
+      "id": "unsupported-ceo",
+      "evidence_hit_at_k": false,
+      "evidence_rank": null,
+      "retrieved_count": 0,
+      "answerable": false
+    },
+    {
+      "id": "unsupported-launch",
+      "evidence_hit_at_k": false,
+      "evidence_rank": null,
+      "retrieved_count": 0,
+      "answerable": false
+    }
+  ],
+  "k": 5,
+  "acceptance": {
+    "passed": true,
+    "required_k": 5,
+    "checks": [
+      {
+        "metric": "evidence_recall_at_5",
+        "actual": 1.0,
+        "operator": ">=",
+        "target": 0.9,
+        "passed": true
+      },
+      {
+        "metric": "mean_reciprocal_rank",
+        "actual": 1.0,
+        "operator": ">=",
+        "target": 1.0,
+        "passed": true
+      },
+      {
+        "metric": "unsupported_retrieval_rate",
+        "actual": 0.0,
+        "operator": "<=",
+        "target": 0.1,
+        "passed": true
+      }
+    ],
+    "failures": []
+  }
+}

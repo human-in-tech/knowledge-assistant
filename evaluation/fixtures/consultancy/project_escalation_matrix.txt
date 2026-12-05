@@ -1,0 +1,23 @@
+PEREGRINE BRIDGE CONSULTING | PROJECT ESCALATION MATRIX
+Owner: Client Delivery Operations
+Version: 1.4
+Effective: 2026-08-20
+Review date: 2027-02-20
+
+DELIVERY QUESTIONS
+The engagement lead is the first contact for scope, schedule, acceptance, and staffing issues.
+If an issue remains unresolved or affects multiple workstreams, the engagement lead escalates it
+to the project director. The project director records the decision and owner in the engagement
+log.
+
+SECURITY AND SAFETY
+Potential security incidents are reported immediately to Security Operations through the
+internal incident queue. Staff do not wait for the next client status meeting. Preserve available
+evidence and follow the Security Incident Runbook. For a P1 service issue, notify the client
+support channel and use the current response target in the Client Support SLA.
+
+LEGACY NOTE
+An older project card lists a 60-minute P1 response target. It is superseded by Client Support
+SLA version 1.7, effective 2026-10-10. The current P1 initial response target is 30 minutes.
+
+All organization, role, and procedure names in this document are synthetic demo data.

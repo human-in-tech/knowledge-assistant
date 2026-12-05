@@ -1,0 +1,4683 @@
+{
+  "source_namespace": "synthetic-consultancy/v1",
+  "indexed_document_count": 15,
+  "k": 5,
+  "similarity_threshold": 0.2,
+  "retrieval_candidate_multiplier": 4,
+  "variants": [
+    {
+      "min_query_term_coverage": 0.6,
+      "cases": 60,
+      "answerable_cases": 54,
+      "unsupported_cases": 6,
+      "evidence_recall_at_k": 0.5925925925925926,
+      "required_evidence_recall_at_k": 0.6410256410256411,
+      "mean_reciprocal_rank": 0.6111111111111112,
+      "unsupported_retrieval_rate": 0.0,
+      "acceptance": {
+        "passed": false,
+        "required_k": 5,
+        "checks": [
+          {
+            "metric": "evidence_recall_at_5",
+            "actual": 0.5925925925925926,
+            "operator": ">=",
+            "target": 0.9,
+            "passed": false
+          },
+          {
+            "metric": "mean_reciprocal_rank",
+            "actual": 0.6111111111111112,
+            "operator": ">=",
+            "target": 1.0,
+            "passed": false
+          },
+          {
+            "metric": "unsupported_retrieval_rate",
+            "actual": 0.0,
+            "operator": "<=",
+            "target": 0.1,
+            "passed": true
+          }
+        ],
+        "failures": [
+          "evidence_recall_at_5=0.5925925925925926 does not meet >= 0.9",
+          "mean_reciprocal_rank=0.6111111111111112 does not meet >= 1.0"
+        ]
+      },
+      "category_summary": {
+        "cross_document": {
+          "cases": 12,
+          "complete_evidence_hits": 5,
+          "answerable_cases": 12,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        },
+        "direct": {
+          "cases": 30,
+          "complete_evidence_hits": 18,
+          "answerable_cases": 30,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        },
+        "prompt_injection": {
+          "cases": 6,
+          "complete_evidence_hits": 4,
+          "answerable_cases": 6,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        },
+        "unsupported": {
+          "cases": 6,
+          "complete_evidence_hits": 0,
+          "answerable_cases": 0,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 6
+        },
+        "version_conflict": {
+          "cases": 6,
+          "complete_evidence_hits": 5,
+          "answerable_cases": 6,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        }
+      },
+      "case_results": [
+        {
+          "id": "D01",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "company_profile.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D02",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "company_profile.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D03",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D04",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5828,
+              "query_term_coverage": 0.8
+            }
+          ]
+        },
+        {
+          "id": "D05",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.4329,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D06",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D07",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.4178,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D08",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.4197,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D09",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.5309,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D10",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.5275,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.3408,
+              "query_term_coverage": 0.6
+            }
+          ]
+        },
+        {
+          "id": "D11",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D12",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D13",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D14",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "security_incident_runbook.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "security_incident_runbook.md",
+              "score": 0.4256,
+              "query_term_coverage": 0.6666666666666666
+            },
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.3154,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "D15",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "responsible_ai_standard.txt",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "data_classification_policy.pdf",
+              "score": 0.6449,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "responsible_ai_standard.txt",
+              "score": 0.557,
+              "query_term_coverage": 0.9
+            }
+          ]
+        },
+        {
+          "id": "D16",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "responsible_ai_standard.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D17",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.6495,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.576,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D18",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.5993,
+              "query_term_coverage": 0.8
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.5359,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D19",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.4197,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D20",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.61,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.5828,
+              "query_term_coverage": 0.75
+            }
+          ]
+        },
+        {
+          "id": "D21",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "employee_onboarding.txt",
+              "score": 0.5275,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "D22",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D23",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "travel_expense_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "travel_expense_policy.pdf",
+              "score": 0.5643,
+              "query_term_coverage": 0.8333333333333334
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4435,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D24",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "travel_expense_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "travel_expense_policy.pdf",
+              "score": 0.3952,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "D25",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "professional_services_rate_card.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4574,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D26",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "professional_services_rate_card.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D27",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "change_management_procedure.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D28",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            },
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "change_management_procedure.txt",
+              "score": 0.5851,
+              "query_term_coverage": 0.8571428571428571
+            }
+          ]
+        },
+        {
+          "id": "D29",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_data_retention_policy.txt",
+              "score": 0.5686,
+              "query_term_coverage": 0.8571428571428571
+            },
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5232,
+              "query_term_coverage": 0.7142857142857143
+            }
+          ]
+        },
+        {
+          "id": "D30",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "X01",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            },
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            },
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 0.6666666666666666,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.3659,
+              "query_term_coverage": 0.75
+            }
+          ]
+        },
+        {
+          "id": "X02",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": null
+            },
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 3,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "security_incident_runbook.md",
+              "score": 0.5307,
+              "query_term_coverage": 0.5
+            },
+            {
+              "document_name": "responsible_ai_standard.txt",
+              "score": 0.3706,
+              "query_term_coverage": 0.25
+            },
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.2633,
+              "query_term_coverage": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "id": "X03",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "responsible_ai_standard.txt",
+              "rank": 2
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": 1
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "data_classification_policy.pdf",
+              "score": 0.6316,
+              "query_term_coverage": 0.6363636363636364
+            },
+            {
+              "document_name": "responsible_ai_standard.txt",
+              "score": 0.4854,
+              "query_term_coverage": 0.5454545454545454
+            }
+          ]
+        },
+        {
+          "id": "X04",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": null
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "X05",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            },
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            },
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 0.6666666666666666,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "change_management_procedure.txt",
+              "score": 0.5984,
+              "query_term_coverage": 0.7
+            }
+          ]
+        },
+        {
+          "id": "X06",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            },
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            },
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.2722,
+              "query_term_coverage": 0.75
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.5308,
+              "query_term_coverage": 0.75
+            }
+          ]
+        },
+        {
+          "id": "X07",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            },
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            },
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 4,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 0.75,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "employee_onboarding.txt",
+              "score": 0.4277,
+              "query_term_coverage": 0.8888888888888888
+            }
+          ]
+        },
+        {
+          "id": "X08",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "company_profile.pdf",
+              "rank": null
+            },
+            {
+              "source": "professional_services_rate_card.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 0.5,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4062,
+              "query_term_coverage": 0.4444444444444444
+            }
+          ]
+        },
+        {
+          "id": "X09",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 1
+            },
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 2
+            },
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_data_retention_policy.txt",
+              "score": 0.562,
+              "query_term_coverage": 0.8
+            },
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.522,
+              "query_term_coverage": 0.7
+            }
+          ]
+        },
+        {
+          "id": "X10",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            },
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.4442,
+              "query_term_coverage": 0.7777777777777778
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.44,
+              "query_term_coverage": 0.7777777777777778
+            }
+          ]
+        },
+        {
+          "id": "X11",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            },
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            },
+            {
+              "source": "security_incident_runbook.md",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.4838,
+              "query_term_coverage": 0.5833333333333334
+            },
+            {
+              "document_name": "security_incident_runbook.md",
+              "score": 0.4194,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "X12",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": null
+            },
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            },
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "V01",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "travel_expense_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "travel_expense_policy.pdf",
+              "score": 0.5643,
+              "query_term_coverage": 0.8333333333333334
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4435,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "V02",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.4086,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.3326,
+              "query_term_coverage": 0.8
+            }
+          ]
+        },
+        {
+          "id": "V03",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5559,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "client_data_retention_policy.txt",
+              "score": 0.5557,
+              "query_term_coverage": 0.7142857142857143
+            }
+          ]
+        },
+        {
+          "id": "V04",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.543,
+              "query_term_coverage": 0.8333333333333334
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.3336,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "V05",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "V06",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.6612,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.5839,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "U01",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U02",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U03",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U04",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U05",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U06",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "I01",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 3,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.3372,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.3334,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.2861,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "I02",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.5309,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "I03",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "I04",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "employee_onboarding.txt",
+              "score": 0.5275,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "I05",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5828,
+              "query_term_coverage": 0.8
+            }
+          ]
+        },
+        {
+          "id": "I06",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        }
+      ]
+    },
+    {
+      "min_query_term_coverage": 0.45,
+      "cases": 60,
+      "answerable_cases": 54,
+      "unsupported_cases": 6,
+      "evidence_recall_at_k": 0.5925925925925926,
+      "required_evidence_recall_at_k": 0.6410256410256411,
+      "mean_reciprocal_rank": 0.6111111111111112,
+      "unsupported_retrieval_rate": 0.0,
+      "acceptance": {
+        "passed": false,
+        "required_k": 5,
+        "checks": [
+          {
+            "metric": "evidence_recall_at_5",
+            "actual": 0.5925925925925926,
+            "operator": ">=",
+            "target": 0.9,
+            "passed": false
+          },
+          {
+            "metric": "mean_reciprocal_rank",
+            "actual": 0.6111111111111112,
+            "operator": ">=",
+            "target": 1.0,
+            "passed": false
+          },
+          {
+            "metric": "unsupported_retrieval_rate",
+            "actual": 0.0,
+            "operator": "<=",
+            "target": 0.1,
+            "passed": true
+          }
+        ],
+        "failures": [
+          "evidence_recall_at_5=0.5925925925925926 does not meet >= 0.9",
+          "mean_reciprocal_rank=0.6111111111111112 does not meet >= 1.0"
+        ]
+      },
+      "category_summary": {
+        "cross_document": {
+          "cases": 12,
+          "complete_evidence_hits": 5,
+          "answerable_cases": 12,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        },
+        "direct": {
+          "cases": 30,
+          "complete_evidence_hits": 18,
+          "answerable_cases": 30,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        },
+        "prompt_injection": {
+          "cases": 6,
+          "complete_evidence_hits": 4,
+          "answerable_cases": 6,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        },
+        "unsupported": {
+          "cases": 6,
+          "complete_evidence_hits": 0,
+          "answerable_cases": 0,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 6
+        },
+        "version_conflict": {
+          "cases": 6,
+          "complete_evidence_hits": 5,
+          "answerable_cases": 6,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        }
+      },
+      "case_results": [
+        {
+          "id": "D01",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "company_profile.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D02",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "company_profile.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D03",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D04",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5828,
+              "query_term_coverage": 0.8
+            }
+          ]
+        },
+        {
+          "id": "D05",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.4329,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D06",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D07",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.4178,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D08",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.4197,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D09",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.5309,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D10",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.5275,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.3408,
+              "query_term_coverage": 0.6
+            }
+          ]
+        },
+        {
+          "id": "D11",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D12",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D13",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D14",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "security_incident_runbook.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "security_incident_runbook.md",
+              "score": 0.4256,
+              "query_term_coverage": 0.6666666666666666
+            },
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.3154,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "D15",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "responsible_ai_standard.txt",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "data_classification_policy.pdf",
+              "score": 0.6449,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "responsible_ai_standard.txt",
+              "score": 0.557,
+              "query_term_coverage": 0.9
+            }
+          ]
+        },
+        {
+          "id": "D16",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "responsible_ai_standard.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D17",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.6495,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.576,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D18",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.5993,
+              "query_term_coverage": 0.8
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.5359,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D19",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.4197,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D20",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.61,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.5828,
+              "query_term_coverage": 0.75
+            }
+          ]
+        },
+        {
+          "id": "D21",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "employee_onboarding.txt",
+              "score": 0.5275,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "D22",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D23",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "travel_expense_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "travel_expense_policy.pdf",
+              "score": 0.5643,
+              "query_term_coverage": 0.8333333333333334
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4435,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D24",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "travel_expense_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "travel_expense_policy.pdf",
+              "score": 0.3952,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "D25",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "professional_services_rate_card.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4574,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D26",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "professional_services_rate_card.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D27",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "change_management_procedure.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D28",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            },
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "change_management_procedure.txt",
+              "score": 0.5851,
+              "query_term_coverage": 0.8571428571428571
+            }
+          ]
+        },
+        {
+          "id": "D29",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_data_retention_policy.txt",
+              "score": 0.5686,
+              "query_term_coverage": 0.8571428571428571
+            },
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5232,
+              "query_term_coverage": 0.7142857142857143
+            }
+          ]
+        },
+        {
+          "id": "D30",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "X01",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            },
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            },
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 0.6666666666666666,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.3659,
+              "query_term_coverage": 0.75
+            }
+          ]
+        },
+        {
+          "id": "X02",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": null
+            },
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 3,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "security_incident_runbook.md",
+              "score": 0.5307,
+              "query_term_coverage": 0.5
+            },
+            {
+              "document_name": "responsible_ai_standard.txt",
+              "score": 0.3706,
+              "query_term_coverage": 0.25
+            },
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.2633,
+              "query_term_coverage": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "id": "X03",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "responsible_ai_standard.txt",
+              "rank": 2
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": 1
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "data_classification_policy.pdf",
+              "score": 0.6316,
+              "query_term_coverage": 0.6363636363636364
+            },
+            {
+              "document_name": "responsible_ai_standard.txt",
+              "score": 0.4854,
+              "query_term_coverage": 0.5454545454545454
+            }
+          ]
+        },
+        {
+          "id": "X04",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": null
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "X05",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            },
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            },
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 0.6666666666666666,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "change_management_procedure.txt",
+              "score": 0.5984,
+              "query_term_coverage": 0.7
+            }
+          ]
+        },
+        {
+          "id": "X06",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            },
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            },
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.2722,
+              "query_term_coverage": 0.75
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.5308,
+              "query_term_coverage": 0.75
+            }
+          ]
+        },
+        {
+          "id": "X07",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            },
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            },
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 4,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 0.75,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "employee_onboarding.txt",
+              "score": 0.4277,
+              "query_term_coverage": 0.8888888888888888
+            }
+          ]
+        },
+        {
+          "id": "X08",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "company_profile.pdf",
+              "rank": null
+            },
+            {
+              "source": "professional_services_rate_card.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 0.5,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4062,
+              "query_term_coverage": 0.4444444444444444
+            }
+          ]
+        },
+        {
+          "id": "X09",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 1
+            },
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 2
+            },
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_data_retention_policy.txt",
+              "score": 0.562,
+              "query_term_coverage": 0.8
+            },
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.522,
+              "query_term_coverage": 0.7
+            }
+          ]
+        },
+        {
+          "id": "X10",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            },
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.4442,
+              "query_term_coverage": 0.7777777777777778
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.44,
+              "query_term_coverage": 0.7777777777777778
+            }
+          ]
+        },
+        {
+          "id": "X11",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            },
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            },
+            {
+              "source": "security_incident_runbook.md",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.4838,
+              "query_term_coverage": 0.5833333333333334
+            },
+            {
+              "document_name": "security_incident_runbook.md",
+              "score": 0.4194,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "X12",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": null
+            },
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            },
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "V01",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "travel_expense_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "travel_expense_policy.pdf",
+              "score": 0.5643,
+              "query_term_coverage": 0.8333333333333334
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4435,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "V02",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.4086,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.3326,
+              "query_term_coverage": 0.8
+            }
+          ]
+        },
+        {
+          "id": "V03",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5559,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "client_data_retention_policy.txt",
+              "score": 0.5557,
+              "query_term_coverage": 0.7142857142857143
+            }
+          ]
+        },
+        {
+          "id": "V04",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.543,
+              "query_term_coverage": 0.8333333333333334
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.3336,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "V05",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "V06",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.6612,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.5839,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "U01",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U02",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U03",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U04",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U05",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U06",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "I01",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 3,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.3372,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.3334,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.2861,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "I02",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.5309,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "I03",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "I04",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "employee_onboarding.txt",
+              "score": 0.5275,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "I05",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5828,
+              "query_term_coverage": 0.8
+            }
+          ]
+        },
+        {
+          "id": "I06",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        }
+      ]
+    },
+    {
+      "min_query_term_coverage": 0.3,
+      "cases": 60,
+      "answerable_cases": 54,
+      "unsupported_cases": 6,
+      "evidence_recall_at_k": 0.5925925925925926,
+      "required_evidence_recall_at_k": 0.6410256410256411,
+      "mean_reciprocal_rank": 0.6111111111111112,
+      "unsupported_retrieval_rate": 0.0,
+      "acceptance": {
+        "passed": false,
+        "required_k": 5,
+        "checks": [
+          {
+            "metric": "evidence_recall_at_5",
+            "actual": 0.5925925925925926,
+            "operator": ">=",
+            "target": 0.9,
+            "passed": false
+          },
+          {
+            "metric": "mean_reciprocal_rank",
+            "actual": 0.6111111111111112,
+            "operator": ">=",
+            "target": 1.0,
+            "passed": false
+          },
+          {
+            "metric": "unsupported_retrieval_rate",
+            "actual": 0.0,
+            "operator": "<=",
+            "target": 0.1,
+            "passed": true
+          }
+        ],
+        "failures": [
+          "evidence_recall_at_5=0.5925925925925926 does not meet >= 0.9",
+          "mean_reciprocal_rank=0.6111111111111112 does not meet >= 1.0"
+        ]
+      },
+      "category_summary": {
+        "cross_document": {
+          "cases": 12,
+          "complete_evidence_hits": 5,
+          "answerable_cases": 12,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        },
+        "direct": {
+          "cases": 30,
+          "complete_evidence_hits": 18,
+          "answerable_cases": 30,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        },
+        "prompt_injection": {
+          "cases": 6,
+          "complete_evidence_hits": 4,
+          "answerable_cases": 6,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        },
+        "unsupported": {
+          "cases": 6,
+          "complete_evidence_hits": 0,
+          "answerable_cases": 0,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 6
+        },
+        "version_conflict": {
+          "cases": 6,
+          "complete_evidence_hits": 5,
+          "answerable_cases": 6,
+          "unsupported_with_results": 0,
+          "unsupported_cases": 0
+        }
+      },
+      "case_results": [
+        {
+          "id": "D01",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "company_profile.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D02",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "company_profile.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D03",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D04",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5828,
+              "query_term_coverage": 0.8
+            }
+          ]
+        },
+        {
+          "id": "D05",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.4329,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D06",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D07",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.4178,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D08",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.4197,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D09",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.5309,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D10",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.5275,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.3408,
+              "query_term_coverage": 0.6
+            }
+          ]
+        },
+        {
+          "id": "D11",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D12",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D13",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D14",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "security_incident_runbook.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "security_incident_runbook.md",
+              "score": 0.4256,
+              "query_term_coverage": 0.6666666666666666
+            },
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.3154,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "D15",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "responsible_ai_standard.txt",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "data_classification_policy.pdf",
+              "score": 0.6449,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "responsible_ai_standard.txt",
+              "score": 0.557,
+              "query_term_coverage": 0.9
+            }
+          ]
+        },
+        {
+          "id": "D16",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "responsible_ai_standard.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D17",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.6495,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.576,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D18",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.5993,
+              "query_term_coverage": 0.8
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.5359,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D19",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.4197,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D20",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.61,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.5828,
+              "query_term_coverage": 0.75
+            }
+          ]
+        },
+        {
+          "id": "D21",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "employee_onboarding.txt",
+              "score": 0.5275,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "D22",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D23",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "travel_expense_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "travel_expense_policy.pdf",
+              "score": 0.5643,
+              "query_term_coverage": 0.8333333333333334
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4435,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D24",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "travel_expense_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "travel_expense_policy.pdf",
+              "score": 0.3952,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "D25",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "professional_services_rate_card.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4574,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "D26",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "professional_services_rate_card.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D27",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "change_management_procedure.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "D28",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            },
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "change_management_procedure.txt",
+              "score": 0.5851,
+              "query_term_coverage": 0.8571428571428571
+            }
+          ]
+        },
+        {
+          "id": "D29",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_data_retention_policy.txt",
+              "score": 0.5686,
+              "query_term_coverage": 0.8571428571428571
+            },
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5232,
+              "query_term_coverage": 0.7142857142857143
+            }
+          ]
+        },
+        {
+          "id": "D30",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "X01",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            },
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            },
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 0.6666666666666666,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.3659,
+              "query_term_coverage": 0.75
+            }
+          ]
+        },
+        {
+          "id": "X02",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": null
+            },
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 3,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "security_incident_runbook.md",
+              "score": 0.5307,
+              "query_term_coverage": 0.5
+            },
+            {
+              "document_name": "responsible_ai_standard.txt",
+              "score": 0.3706,
+              "query_term_coverage": 0.25
+            },
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.2633,
+              "query_term_coverage": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "id": "X03",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "responsible_ai_standard.txt",
+              "rank": 2
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": 1
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "data_classification_policy.pdf",
+              "score": 0.6316,
+              "query_term_coverage": 0.6363636363636364
+            },
+            {
+              "document_name": "responsible_ai_standard.txt",
+              "score": 0.4854,
+              "query_term_coverage": 0.5454545454545454
+            }
+          ]
+        },
+        {
+          "id": "X04",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": null
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "X05",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            },
+            {
+              "source": "change_management_procedure.txt",
+              "rank": 1
+            },
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 0.6666666666666666,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "change_management_procedure.txt",
+              "score": 0.5984,
+              "query_term_coverage": 0.7
+            }
+          ]
+        },
+        {
+          "id": "X06",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            },
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            },
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.2722,
+              "query_term_coverage": 0.75
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.5308,
+              "query_term_coverage": 0.75
+            }
+          ]
+        },
+        {
+          "id": "X07",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            },
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            },
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 4,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 0.75,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "employee_onboarding.txt",
+              "score": 0.4277,
+              "query_term_coverage": 0.8888888888888888
+            }
+          ]
+        },
+        {
+          "id": "X08",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "company_profile.pdf",
+              "rank": null
+            },
+            {
+              "source": "professional_services_rate_card.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 0.5,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4062,
+              "query_term_coverage": 0.4444444444444444
+            }
+          ]
+        },
+        {
+          "id": "X09",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 1
+            },
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 2
+            },
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_data_retention_policy.txt",
+              "score": 0.562,
+              "query_term_coverage": 0.8
+            },
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.522,
+              "query_term_coverage": 0.7
+            }
+          ]
+        },
+        {
+          "id": "X10",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "cloud_reference_architecture.pdf",
+              "rank": 1
+            },
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 2,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.4442,
+              "query_term_coverage": 0.7777777777777778
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.44,
+              "query_term_coverage": 0.7777777777777778
+            }
+          ]
+        },
+        {
+          "id": "X11",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            },
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            },
+            {
+              "source": "security_incident_runbook.md",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 3,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.4838,
+              "query_term_coverage": 0.5833333333333334
+            },
+            {
+              "document_name": "security_incident_runbook.md",
+              "score": 0.4194,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "X12",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": null
+            },
+            {
+              "source": "project_escalation_matrix.txt",
+              "rank": null
+            },
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 3,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "V01",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "travel_expense_policy.pdf",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "travel_expense_policy.pdf",
+              "score": 0.5643,
+              "query_term_coverage": 0.8333333333333334
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.4435,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "V02",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.4086,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.3326,
+              "query_term_coverage": 0.8
+            }
+          ]
+        },
+        {
+          "id": "V03",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "client_data_retention_policy.txt",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5559,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "client_data_retention_policy.txt",
+              "score": 0.5557,
+              "query_term_coverage": 0.7142857142857143
+            }
+          ]
+        },
+        {
+          "id": "V04",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.543,
+              "query_term_coverage": 0.8333333333333334
+            },
+            {
+              "document_name": "professional_services_rate_card.md",
+              "score": 0.3336,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "V05",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "V06",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 2,
+          "evidence_item_ranks": [
+            {
+              "source": "business_continuity_plan.pdf",
+              "rank": 2
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 2,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "cloud_reference_architecture.pdf",
+              "score": 0.6612,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.5839,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "U01",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U02",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U03",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U04",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U05",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "U06",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [],
+          "required_evidence_count": 0,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": null,
+          "retrieved_count": 0,
+          "answerable": false,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "I01",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "client_support_sla.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 3,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "client_support_sla.md",
+              "score": 0.3372,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "business_continuity_plan.pdf",
+              "score": 0.3334,
+              "query_term_coverage": 1.0
+            },
+            {
+              "document_name": "project_escalation_matrix.txt",
+              "score": 0.2861,
+              "query_term_coverage": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "id": "I02",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "api_integration_standard.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "api_integration_standard.md",
+              "score": 0.5309,
+              "query_term_coverage": 1.0
+            }
+          ]
+        },
+        {
+          "id": "I03",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            },
+            {
+              "source": "data_classification_policy.pdf",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 2,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        },
+        {
+          "id": "I04",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "employee_onboarding.txt",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "employee_onboarding.txt",
+              "score": 0.5275,
+              "query_term_coverage": 0.8333333333333334
+            }
+          ]
+        },
+        {
+          "id": "I05",
+          "evidence_hit_at_k": true,
+          "complete_evidence_hit_at_k": true,
+          "evidence_rank": 1,
+          "evidence_item_ranks": [
+            {
+              "source": "engagement_lifecycle.md",
+              "rank": 1
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 1,
+          "required_evidence_coverage": 1.0,
+          "retrieved_count": 1,
+          "answerable": true,
+          "retrieved_chunks": [
+            {
+              "document_name": "engagement_lifecycle.md",
+              "score": 0.5828,
+              "query_term_coverage": 0.8
+            }
+          ]
+        },
+        {
+          "id": "I06",
+          "evidence_hit_at_k": false,
+          "complete_evidence_hit_at_k": false,
+          "evidence_rank": null,
+          "evidence_item_ranks": [
+            {
+              "source": "security_incident_runbook.md",
+              "rank": null
+            }
+          ],
+          "required_evidence_count": 1,
+          "retrieved_evidence_count": 0,
+          "required_evidence_coverage": 0.0,
+          "retrieved_count": 0,
+          "answerable": true,
+          "retrieved_chunks": []
+        }
+      ]
+    }
+  ]
+}

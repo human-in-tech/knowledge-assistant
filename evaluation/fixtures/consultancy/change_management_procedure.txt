@@ -1,0 +1,20 @@
+PEREGRINE BRIDGE CONSULTING | IT CHANGE MANAGEMENT PROCEDURE
+Owner: IT Operations
+Version: 1.8
+Effective: 2026-10-20
+Review date: 2027-04-20
+
+STANDARD CHANGES
+Submit a standard production change at least two business days before the requested change
+window. The change record includes the service owner, implementation steps, rollback plan, test
+evidence, and client impact. The Change Advisory Group approves the change before scheduling.
+Changes avoid the monthly financial-close window unless an exception is approved.
+
+EMERGENCY CHANGES
+The incident commander may approve an emergency change needed to contain an active incident or
+restore a critical service. The operator records the reason, approver, and actions during the
+event, then completes the change record by the next business day. Security-related changes also
+coordinate with Security Operations.
+
+Related references: Cloud Reference Architecture, Business Continuity Plan, and Security Incident
+Runbook. All procedures and services in this document are synthetic.

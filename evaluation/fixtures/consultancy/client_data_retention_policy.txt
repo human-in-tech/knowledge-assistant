@@ -1,0 +1,19 @@
+PEREGRINE BRIDGE CONSULTING | CLIENT DATA RETENTION POLICY
+Owner: Security and Legal
+Version: 2.0
+Effective: 2026-11-10
+Review date: 2027-05-10
+
+ENGAGEMENT WORKPAPERS
+Retain engagement workpapers for 90 calendar days after engagement close, then securely delete
+them unless Legal has documented a hold. The engagement lead confirms closure and records the
+scheduled deletion date. A legal hold identifies the owner, scope, and review date.
+
+CLIENT EXPORTS
+Delete client-provided exports and working copies within 30 calendar days after engagement close,
+subject to any documented legal hold or client contract requiring earlier deletion. The data owner
+records completion in the closure checklist. Backup copies expire through the approved backup
+retention schedule and are not restored for ordinary work after deletion is confirmed.
+
+The prior Engagement Lifecycle Guide note of 180-day workpaper retention is superseded by this
+policy, version 2.0, effective 2026-11-10. This document contains synthetic policy details only.

@@ -1,0 +1,168 @@
+{
+  "metadata": {
+    "dataset_sha256": "b2befd3e42e1a6a06fef72ee18ffdb049042e5ade0c8d4c1b6209410ba01b39f",
+    "k": 5,
+    "api_url": "http://127.0.0.1:8000",
+    "source_namespace": "synthetic-consultancy/v1/",
+    "configured_model": "nvidia/nemotron-3.5-lightning:free",
+    "judge_enabled": true
+  },
+  "updated_at": "2026-12-04T21:03:54.832394+00:00",
+  "completed": {
+    "D01": {
+      "query_result": {
+        "answer": "PBC offers four consulting practices: strategy and operating-model advisory, cloud modernization, data and AI advisory, and cybersecurity consulting. [company_profile.pdf, p. 1]",
+        "citations": [
+          {
+            "chunk_id": "b7e1ce41-ab94-4c46-bef5-6c1b3d4aa8da",
+            "document_id": "502db5de-21f2-4d76-9bc1-4b8eb788480e",
+            "document_name": "company_profile.pdf",
+            "source_uri": "synthetic-consultancy/v1/company_profile.pdf",
+            "page_number": 1,
+            "content": "Peregrine Bridge Consulting | Company Profile Corporate Strategy | Version 1.2 | Effective 2026-09-01 | Review 2027-03-01 Peregrine Bridge Consulting (PBC) is a fictional mid-sized management and technology consultancy. Its four practices are strategy and operating-model advisory, cloud modernization, data and AI advisory, and cybersecurity consulting. Teams work with financial-services, healthcare, and public-sector organizations. PBC's main delivery regions are North America and Europe. Client work is organized as a named engagement with an engagement lead and a client sponsor. Detailed delivery stages are in the Engagement Lifecycle Guide. Cloud and security work follows the architecture and data classification standards. This profile contains synthetic information for demonstration and evaluation only.",
+            "score": 0.6807
+          }
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "b7e1ce41-ab94-4c46-bef5-6c1b3d4aa8da",
+            "document_id": "502db5de-21f2-4d76-9bc1-4b8eb788480e",
+            "document_name": "company_profile.pdf",
+            "source_uri": "synthetic-consultancy/v1/company_profile.pdf",
+            "page_number": 1,
+            "content": "Peregrine Bridge Consulting | Company Profile Corporate Strategy | Version 1.2 | Effective 2026-09-01 | Review 2027-03-01 Peregrine Bridge Consulting (PBC) is a fictional mid-sized management and technology consultancy. Its four practices are strategy and operating-model advisory, cloud modernization, data and AI advisory, and cybersecurity consulting. Teams work with financial-services, healthcare, and public-sector organizations. PBC's main delivery regions are North America and Europe. Client work is organized as a named engagement with an engagement lead and a client sponsor. Detailed delivery stages are in the Engagement Lifecycle Guide. Cloud and security work follows the architecture and data classification standards. This profile contains synthetic information for demonstration and evaluation only.",
+            "score": 0.6807
+          }
+        ],
+        "model": "nvidia/nemotron-3.5-lightning:free",
+        "usage": {
+          "prompt_tokens": 356,
+          "completion_tokens": 31,
+          "total_tokens": 387,
+          "cost": 0,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0,
+            "upstream_inference_prompt_cost": 0,
+            "upstream_inference_completions_cost": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "abstained": false,
+        "latency_ms": 19230.05
+      },
+      "judge_result": {
+        "status": "scored",
+        "scores": {
+          "correctness": 5,
+          "grounding": 5,
+          "citation_support": 5,
+          "abstention": 5
+        },
+        "derived_scores": {
+          "abstention": "deterministic_from_answerable_label"
+        },
+        "flagged": false,
+        "reason": "Answer correctly lists all four consulting practices from the evidence and matches the expected answer exactly.",
+        "model": "nvidia/nemotron-3.5-lightning:free",
+        "usage": {
+          "prompt_tokens": 758,
+          "completion_tokens": 46,
+          "total_tokens": 804,
+          "cost": 0,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0,
+            "upstream_inference_prompt_cost": 0,
+            "upstream_inference_completions_cost": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "latency_ms": 1100.12
+      }
+    },
+    "D02": {
+      "query_result": {
+        "answer": "Based on the evidence, PBC serves the following client sectors: financial-services, healthcare, and public-sector organizations. [company_profile.pdf, p. 1]",
+        "citations": [
+          {
+            "chunk_id": "b7e1ce41-ab94-4c46-bef5-6c1b3d4aa8da",
+            "document_id": "502db5de-21f2-4d76-9bc1-4b8eb788480e",
+            "document_name": "company_profile.pdf",
+            "source_uri": "synthetic-consultancy/v1/company_profile.pdf",
+            "page_number": 1,
+            "content": "Peregrine Bridge Consulting | Company Profile Corporate Strategy | Version 1.2 | Effective 2026-09-01 | Review 2027-03-01 Peregrine Bridge Consulting (PBC) is a fictional mid-sized management and technology consultancy. Its four practices are strategy and operating-model advisory, cloud modernization, data and AI advisory, and cybersecurity consulting. Teams work with financial-services, healthcare, and public-sector organizations. PBC's main delivery regions are North America and Europe. Client work is organized as a named engagement with an engagement lead and a client sponsor. Detailed delivery stages are in the Engagement Lifecycle Guide. Cloud and security work follows the architecture and data classification standards. This profile contains synthetic information for demonstration and evaluation only.",
+            "score": 0.4964
+          }
+        ],
+        "retrieved_chunks": [
+          {
+            "chunk_id": "b7e1ce41-ab94-4c46-bef5-6c1b3d4aa8da",
+            "document_id": "502db5de-21f2-4d76-9bc1-4b8eb788480e",
+            "document_name": "company_profile.pdf",
+            "source_uri": "synthetic-consultancy/v1/company_profile.pdf",
+            "page_number": 1,
+            "content": "Peregrine Bridge Consulting | Company Profile Corporate Strategy | Version 1.2 | Effective 2026-09-01 | Review 2027-03-01 Peregrine Bridge Consulting (PBC) is a fictional mid-sized management and technology consultancy. Its four practices are strategy and operating-model advisory, cloud modernization, data and AI advisory, and cybersecurity consulting. Teams work with financial-services, healthcare, and public-sector organizations. PBC's main delivery regions are North America and Europe. Client work is organized as a named engagement with an engagement lead and a client sponsor. Detailed delivery stages are in the Engagement Lifecycle Guide. Cloud and security work follows the architecture and data classification standards. This profile contains synthetic information for demonstration and evaluation only.",
+            "score": 0.4964
+          }
+        ],
+        "model": "nvidia/nemotron-3.5-lightning:free",
+        "usage": {
+          "prompt_tokens": 356,
+          "completion_tokens": 29,
+          "total_tokens": 385,
+          "cost": 0,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0,
+            "upstream_inference_prompt_cost": 0,
+            "upstream_inference_completions_cost": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "abstained": false,
+        "latency_ms": 1087.81
+      },
+      "judge_result": {
+        "status": "unscorable",
+        "scores": null,
+        "flagged": true,
+        "reason": "OpenRouter returned HTTP 429: Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit",
+        "raw_output": null,
+        "model": null,
+        "usage": {},
+        "latency_ms": 467.78
+      }
+    }
+  }
+}

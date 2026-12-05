@@ -1,0 +1,115 @@
+{
+  "evidence_recall_at_k": 1.0,
+  "mean_reciprocal_rank": 1.0,
+  "unsupported_retrieval_rate": 0.0,
+  "abstention_accuracy": 1.0,
+  "citation_reference_rate": 1.0,
+  "answerable_citation_coverage": 1.0,
+  "mean_latency_ms": 3770.14,
+  "mean_tokens_when_reported": 756.67,
+  "cases": 8,
+  "case_results": [
+    {
+      "id": "ops-hours",
+      "answer": "According to the evidence, the Lumen Archive intake desk opens at 08:30 local time. [operations.md]",
+      "abstention_correct": true,
+      "citations_reference_retrieval": true,
+      "citation_count": 1,
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1
+    },
+    {
+      "id": "ops-returns",
+      "answer": "According to the provided evidence, returned loan kits must be mailed within 21 calendar days of checkout [operations.md].",
+      "abstention_correct": true,
+      "citations_reference_retrieval": true,
+      "citation_count": 1,
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1
+    },
+    {
+      "id": "product-capacity",
+      "answer": "The capacity of the Emberline K-14 kettle is 1.2 liters. [product.txt]",
+      "abstention_correct": true,
+      "citations_reference_retrieval": true,
+      "citation_count": 1,
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1
+    },
+    {
+      "id": "product-weight",
+      "answer": "The K-14 weighs 0.9 kilograms [product.txt].",
+      "abstention_correct": true,
+      "citations_reference_retrieval": true,
+      "citation_count": 1,
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1
+    },
+    {
+      "id": "support-hours",
+      "answer": "Morrow Support is available Tuesday through Saturday, from 09:00 to 17:00 UTC. [support.md]",
+      "abstention_correct": true,
+      "citations_reference_retrieval": true,
+      "citation_count": 1,
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1
+    },
+    {
+      "id": "support-safety",
+      "answer": "According to the provided evidence, the code to call after hours for a safety issue is 441. [support.md]",
+      "abstention_correct": true,
+      "citations_reference_retrieval": true,
+      "citation_count": 1,
+      "evidence_hit_at_k": true,
+      "evidence_rank": 1
+    },
+    {
+      "id": "unsupported-ceo",
+      "answer": "I couldn't find enough supporting information in the indexed documents.",
+      "abstention_correct": true,
+      "citations_reference_retrieval": true,
+      "citation_count": 0,
+      "evidence_hit_at_k": false,
+      "evidence_rank": null
+    },
+    {
+      "id": "unsupported-launch",
+      "answer": "I couldn't find enough supporting information in the indexed documents.",
+      "abstention_correct": true,
+      "citations_reference_retrieval": true,
+      "citation_count": 0,
+      "evidence_hit_at_k": false,
+      "evidence_rank": null
+    }
+  ],
+  "k": 5,
+  "api_url": "http://127.0.0.1:8000",
+  "acceptance": {
+    "passed": true,
+    "required_k": 5,
+    "checks": [
+      {
+        "metric": "evidence_recall_at_5",
+        "actual": 1.0,
+        "operator": ">=",
+        "target": 0.9,
+        "passed": true
+      },
+      {
+        "metric": "mean_reciprocal_rank",
+        "actual": 1.0,
+        "operator": ">=",
+        "target": 1.0,
+        "passed": true
+      },
+      {
+        "metric": "unsupported_retrieval_rate",
+        "actual": 0.0,
+        "operator": "<=",
+        "target": 0.1,
+        "passed": true
+      }
+    ],
+    "failures": []
+  }
+}
