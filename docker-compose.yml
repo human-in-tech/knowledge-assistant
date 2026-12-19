@@ -2,11 +2,11 @@ services:
   db:
     image: pgvector/pgvector:pg16
     environment:
-      POSTGRES_DB: knowledge
+      POSTGRES_DB: knowledge_local
       POSTGRES_USER: assistant
       POSTGRES_PASSWORD: assistant
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5433:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
@@ -17,8 +17,11 @@ services:
   api:
     build: .
     env_file: .env
+    environment:
+      APP_MODE: ${APP_MODE:-demo}
+      DATABASE_URL: postgresql+psycopg://assistant:assistant@db:5432/knowledge_local
     ports:
-      - "8000:8000"
+      - "127.0.0.1:8000:8000"
     volumes:
       - ./data:/workspace/data
     depends_on:

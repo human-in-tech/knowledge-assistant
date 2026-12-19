@@ -1,3 +1,6 @@
+from datetime import datetime
+from typing import Literal
+
 from pydantic import BaseModel, Field, field_validator
 
 
@@ -33,4 +36,57 @@ class DocumentSummary(BaseModel):
     source_type: str
     source_uri: str
     status: str
-    created_at: str
+    created_at: datetime | None
+    chunk_count: int
+
+
+class DocumentIngestResponse(DocumentSummary):
+    created: bool
+
+
+class DocumentChunkSummary(BaseModel):
+    id: str
+    chunk_index: int
+    page_number: int | None
+    content: str
+
+
+class DocumentDetail(DocumentSummary):
+    chunks: list[DocumentChunkSummary]
+
+
+class RetrievedPassage(BaseModel):
+    chunk_id: str
+    document_id: str
+    document_name: str
+    source_uri: str
+    page_number: int | None
+    content: str
+    score: float
+
+
+class QueryResponse(BaseModel):
+    answer: str
+    citations: list[RetrievedPassage]
+    retrieved_chunks: list[RetrievedPassage]
+    model: str | None
+    usage: dict = Field(default_factory=dict)
+    abstained: bool
+    latency_ms: float
+
+
+class DeleteDocumentResponse(BaseModel):
+    deleted: bool
+    cleanup_pending: bool
+
+
+class HealthResponse(BaseModel):
+    status: str
+    database: str
+
+
+class CapabilitiesResponse(BaseModel):
+    app_mode: Literal["local", "demo"]
+    can_query: bool = True
+    can_browse_documents: bool = True
+    can_manage_documents: bool

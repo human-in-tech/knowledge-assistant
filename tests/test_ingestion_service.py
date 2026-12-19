@@ -1,6 +1,8 @@
 from io import BytesIO
+import os
 from pathlib import Path
 from types import SimpleNamespace
+import time
 
 import pymupdf
 import pytest
@@ -57,6 +59,7 @@ class FakeSession:
                 self.document.source_type,
                 self.document.content_hash,
                 self.document.status,
+                self.document.metadata_json,
             )
 
     def commit(self):
@@ -75,6 +78,7 @@ class FakeSession:
                 self.document.source_type,
                 self.document.content_hash,
                 self.document.status,
+                self.document.metadata_json,
             ) = self._snapshot
 
 
@@ -84,6 +88,8 @@ def make_settings(upload_dir: Path):
         max_upload_bytes=1_000_000,
         chunk_size=20,
         chunk_overlap=2,
+        embedding_model="test-model",
+        embedding_model_revision="test-revision",
         embedding_dimensions=2,
     )
 
@@ -148,6 +154,15 @@ def test_supported_text_files_flow_through_ingestion(
     assert document.status == "indexed"
     assert document.file_path is not None
     assert Path(document.file_path).is_file()
+    assert document.metadata_json["indexing"]["embedding"] == {
+        "model": "test-model",
+        "revision": "test-revision",
+        "dimensions": 2,
+    }
+    assert document.metadata_json["indexing"]["chunking"] == {
+        "chunk_size": 20,
+        "chunk_overlap": 2,
+    }
 
 
 def test_pdf_and_docx_files_flow_through_ingestion(tmp_path, monkeypatch):
@@ -194,11 +209,38 @@ def test_duplicate_upload_is_idempotent_and_removes_temporary_copy(tmp_path, mon
     session = FakeSession(duplicate=duplicate)
     service = IngestionService(embedder=FakeEmbedder())
 
-    result = service.ingest_file(session, "evidence.txt", b"same text")
+    result = service.ingest_file_result(session, "evidence.txt", b"same text")
 
-    assert result is duplicate
+    assert result.document is duplicate
+    assert result.created is False
     assert list(tmp_path.iterdir()) == []
     assert session.added == []
+
+
+def test_orphan_reconciliation_removes_only_old_managed_unreferenced_files(tmp_path, monkeypatch):
+    monkeypatch.setattr("app.ingestion.service.get_settings", lambda: make_settings(tmp_path))
+    referenced = tmp_path / f"{'a' * 32}.txt"
+    orphan = tmp_path / f"{'b' * 32}.pdf"
+    recent = tmp_path / f"{'c' * 32}.md"
+    unmanaged = tmp_path / "customer-notes.txt"
+    for path in (referenced, orphan, recent, unmanaged):
+        path.write_text("source", encoding="utf-8")
+    old_time = time.time() - 2 * 60 * 60
+    os.utime(referenced, (old_time, old_time))
+    os.utime(orphan, (old_time, old_time))
+    os.utime(unmanaged, (old_time, old_time))
+
+    class Session:
+        def scalars(self, statement):
+            return iter([str(referenced)])
+
+    result = IngestionService(embedder=FakeEmbedder()).reconcile_orphaned_uploads(Session())
+
+    assert result == {"removed": 1, "pending": 0}
+    assert referenced.exists()
+    assert recent.exists()
+    assert unmanaged.exists()
+    assert not orphan.exists()
 
 
 def make_indexed_document(source_path: Path) -> Document:

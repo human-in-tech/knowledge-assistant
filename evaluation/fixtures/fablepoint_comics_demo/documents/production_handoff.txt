@@ -1,0 +1,15 @@
+SYNTHETIC DEMO MATERIAL - Fablepoint Comics, its people, titles, policies, and figures are fictional.
+Print Production Handoff Checklist
+Owner: Production Operations | Version: 1.0 | Effective: 2026-12-01 | Review: 2027-06-01
+
+Required package
+
+The Production Lead receives the final interior PDF, final cover PDF, issue metadata, approved creator credits, and the completed rights-clearance record.
+
+The Production Lead checks that fonts are embedded, the interior uses the approved trim size and 0.125-inch bleed, images are at least 300 dpi, and the cover barcode and issue number match the release record.
+
+Approval and delivery
+
+The Production Lead signs the technical handoff checklist before the package is transmitted to the printer. An incomplete package is returned to the assigned editor with the missing item listed.
+
+For Meridian Circuit #12, final printer files are due on 2027-04-07. The release calendar controls the due date; this checklist controls the package checks.

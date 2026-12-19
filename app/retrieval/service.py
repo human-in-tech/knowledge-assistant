@@ -5,6 +5,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.core.config import get_settings
+from app.embeddings.indexing import ensure_index_compatible
 from app.embeddings.sentence_transformers import SentenceTransformerEmbeddings
 from app.storage.models import Document, DocumentChunk
 
@@ -151,6 +152,7 @@ class RetrievalService:
             raise RuntimeError(
                 "Embedding provider returned a query vector with an unexpected dimension"
             )
+        ensure_index_compatible(session, self.embedder, self.settings, document_ids)
         requested_top_k = self.settings.top_k if top_k is None else top_k
         candidate_limit = requested_top_k * getattr(
             self.settings, "retrieval_candidate_multiplier", 1

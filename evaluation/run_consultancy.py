@@ -29,6 +29,7 @@ REVIEW_CATEGORIES = (
 REVIEW_SAMPLE_SEED = 20261127
 MIN_PROVIDER_INTERVAL_SECONDS = 5.0
 RATE_LIMIT_RETRY_DELAYS = (30.0, 60.0, 90.0)
+API_QUERY_TIMEOUT_SECONDS = 300
 
 
 def _configured_model() -> str:
@@ -196,11 +197,23 @@ def main(
         for attempt in range(retry_count + 1):
             wait_for_provider_slot()
             reserve_provider_call()
-            api_response = httpx.post(
-                f"{api_root}/query",
-                json={"query": case["question"], "top_k": k, "document_ids": document_ids},
-                timeout=120,
-            )
+            try:
+                api_response = httpx.post(
+                    f"{api_root}/query",
+                    json={"query": case["question"], "top_k": k, "document_ids": document_ids},
+                    timeout=API_QUERY_TIMEOUT_SECONDS,
+                )
+            except httpx.TimeoutException as exc:
+                completed.setdefault(case["id"], {})["provider_error"] = (
+                    f"Local API query timed out after {API_QUERY_TIMEOUT_SECONDS} seconds; "
+                    "provider outcome is unknown and this case can be retried from the checkpoint."
+                )
+                save_checkpoint()
+                raise RuntimeError(
+                    f"Local API query timed out for {case['id']} after "
+                    f"{API_QUERY_TIMEOUT_SECONDS} seconds. The checkpoint is saved; "
+                    "resume it to retry this case."
+                ) from exc
             try:
                 api_response.raise_for_status()
             except httpx.HTTPStatusError:

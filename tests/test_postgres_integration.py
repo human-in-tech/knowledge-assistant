@@ -1,17 +1,21 @@
 import os
 import uuid
+from datetime import date
 from types import SimpleNamespace
 
 import pytest
 from sqlalchemy import create_engine, text
+from sqlalchemy.engine import make_url
 from sqlalchemy.orm import sessionmaker
 
+from app.api.rate_limit import reserve_demo_query
 from app.core.config import get_settings
+from app.ingestion import import_directory as directory_importer
 from app.ingestion.loaders import ExtractedDocument
 from app.ingestion.service import IngestionService
 from app.retrieval.service import RetrievalService
 from app.storage.database import Base
-from app.storage.models import Document, DocumentChunk
+from app.storage.models import DailyDemoQueryUsage, Document, DocumentChunk
 
 pytestmark = pytest.mark.integration
 
@@ -29,6 +33,9 @@ def postgres_session():
     database_url = os.getenv("TEST_DATABASE_URL")
     if not database_url:
         pytest.skip("Set TEST_DATABASE_URL to run PostgreSQL integration tests")
+    database_url = make_url(database_url)
+    if "connect_timeout" not in database_url.query:
+        database_url = database_url.update_query_dict({"connect_timeout": "5"})
     engine = create_engine(database_url, pool_pre_ping=True)
     if engine.dialect.name != "postgresql":
         engine.dispose()
@@ -68,6 +75,10 @@ def test_pgvector_index_retrieve_filter_and_delete(postgres_session):
         min_query_term_coverage=0.0,
         retrieval_candidate_multiplier=1,
         embedding_dimensions=get_settings().embedding_dimensions,
+        embedding_model=get_settings().embedding_model,
+        embedding_model_revision=get_settings().embedding_model_revision,
+        chunk_size=get_settings().chunk_size,
+        chunk_overlap=get_settings().chunk_overlap,
     )
 
     all_results = retrieval.retrieve(postgres_session, "question", top_k=5)
@@ -125,3 +136,86 @@ def test_pgvector_reindex_rolls_back_old_chunks_and_then_replaces_them(
     assert refreshed.id == document.id
     assert refreshed.content_hash != old_hash
     assert [chunk.content for chunk in refreshed.chunks] == ["new indexed text"]
+
+
+def test_folder_import_is_idempotent_queryable_and_reindexable(
+    postgres_session, tmp_path, monkeypatch
+):
+    source_root = tmp_path / "consultancy"
+    source_root.mkdir()
+    (source_root / "service-level.txt").write_text(
+        "Falcon client service level is 24 hours.", encoding="utf-8"
+    )
+    (source_root / "delivery.md").write_text(
+        "The Orion delivery owner is Mira Chen.", encoding="utf-8"
+    )
+    (source_root / "excluded.csv").write_text("not imported", encoding="utf-8")
+
+    active_settings = get_settings()
+    upload_dir = tmp_path / "uploads"
+    ingestion_settings = SimpleNamespace(
+        upload_dir=upload_dir,
+        max_upload_bytes=active_settings.max_upload_bytes,
+        chunk_size=active_settings.chunk_size,
+        chunk_overlap=active_settings.chunk_overlap,
+        embedding_model=active_settings.embedding_model,
+        embedding_model_revision=active_settings.embedding_model_revision,
+        embedding_dimensions=active_settings.embedding_dimensions,
+    )
+    monkeypatch.setattr(
+        "app.ingestion.service.get_settings", lambda: ingestion_settings
+    )
+    monkeypatch.setattr(
+        directory_importer,
+        "get_settings",
+        lambda: SimpleNamespace(max_batch_import_files=10, max_upload_bytes=active_settings.max_upload_bytes),
+    )
+    monkeypatch.setattr(directory_importer, "initialize_database", lambda: None)
+
+    class SessionScope:
+        def __enter__(self):
+            return postgres_session
+
+        def __exit__(self, error_type, error, traceback):
+            if error_type:
+                postgres_session.rollback()
+
+    monkeypatch.setattr(directory_importer, "SessionLocal", SessionScope)
+    monkeypatch.setattr(
+        directory_importer,
+        "IngestionService",
+        lambda: IngestionService(embedder=FixedEmbedder()),
+    )
+
+    first_run = directory_importer.import_directory(source_root, apply=True)
+    second_run = directory_importer.import_directory(source_root, apply=True)
+
+    assert first_run["counts"] == {"indexed": 2, "skipped_unsupported": 1}
+    assert second_run["counts"] == {"duplicate": 2, "skipped_unsupported": 1}
+    assert str(source_root) not in str(first_run)
+    imported_id = next(
+        entry["document_id"]
+        for entry in first_run["files"]
+        if entry["relative_path"] == "service-level.txt"
+    )
+
+    results = RetrievalService(embedder=FixedEmbedder()).retrieve(
+        postgres_session, "What is the Falcon client service level?"
+    )
+    assert results
+    assert results[0].document_id == imported_id
+
+    reindexed = IngestionService(embedder=FixedEmbedder()).reindex(
+        postgres_session, imported_id
+    )
+    assert reindexed.id == imported_id
+    assert reindexed.metadata_json["indexing"]["embedding"]["dimensions"] == active_settings.embedding_dimensions
+
+
+def test_demo_query_budget_is_persistent_and_enforces_daily_limit(postgres_session):
+    usage_date = date(2026, 12, 19)
+
+    assert reserve_demo_query(postgres_session, limit=2, usage_date=usage_date) is True
+    assert reserve_demo_query(postgres_session, limit=2, usage_date=usage_date) is True
+    assert reserve_demo_query(postgres_session, limit=2, usage_date=usage_date) is False
+    assert postgres_session.get(DailyDemoQueryUsage, usage_date).query_count == 2

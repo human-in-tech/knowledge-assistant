@@ -1,7 +1,7 @@
-from datetime import UTC, datetime
+from datetime import UTC, date, datetime
 
 from pgvector.sqlalchemy import Vector
-from sqlalchemy import JSON, DateTime, ForeignKey, Integer, String, Text
+from sqlalchemy import JSON, CheckConstraint, Date, DateTime, ForeignKey, Integer, String, Text
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.core.config import get_settings
@@ -41,3 +41,13 @@ class DocumentChunk(Base):
     section: Mapped[str | None] = mapped_column(String(512), nullable=True)
     metadata_json: Mapped[dict] = mapped_column("metadata", JSON, default=dict)
     document: Mapped[Document] = relationship(back_populates="chunks")
+
+
+class DailyDemoQueryUsage(Base):
+    __tablename__ = "daily_demo_query_usage"
+    __table_args__ = (
+        CheckConstraint("query_count >= 0", name="ck_daily_demo_query_usage_nonnegative"),
+    )
+
+    usage_date: Mapped[date] = mapped_column(Date, primary_key=True)
+    query_count: Mapped[int] = mapped_column(Integer, nullable=False, default=0)

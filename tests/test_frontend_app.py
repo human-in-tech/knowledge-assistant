@@ -38,6 +38,15 @@ def test_frontend_reindex_button_calls_reindex_api(monkeypatch):
     def fake_request(method, url, **kwargs):
         calls.append((method, url))
         if method == "GET":
+            if url.endswith("/capabilities"):
+                return Response(
+                    {
+                        "app_mode": "local",
+                        "can_query": True,
+                        "can_browse_documents": True,
+                        "can_manage_documents": True,
+                    }
+                )
             return Response(
                 [
                     {
@@ -58,3 +67,50 @@ def test_frontend_reindex_button_calls_reindex_api(monkeypatch):
 
     assert ("POST", "http://localhost:8000/documents/doc-1/reindex") in calls
     assert any("Re-indexed manual.txt" in item.value for item in app.success)
+
+
+def test_demo_frontend_shows_guidance_without_management_controls(monkeypatch):
+    class Response:
+        is_success = True
+        text = ""
+
+        def __init__(self, payload=None):
+            self.payload = payload or {}
+
+        def json(self):
+            return self.payload
+
+    def fake_request(method, url, **kwargs):
+        if url.endswith("/capabilities"):
+            return Response(
+                {
+                    "app_mode": "demo",
+                    "can_query": True,
+                    "can_browse_documents": True,
+                    "can_manage_documents": False,
+                }
+            )
+        if url.endswith("/documents"):
+            return Response(
+                [
+                    {
+                        "id": "doc-1",
+                        "filename": "editorial_governance.pdf",
+                        "chunk_count": 1,
+                        "status": "indexed",
+                    }
+                ]
+            )
+        return Response({"chunks": [{"content": "The Editorial Director issues the final written greenlight."}]})
+
+    monkeypatch.setattr("httpx.request", fake_request)
+    app = make_app_test().run()
+
+    markdown = [item.value for item in app.markdown]
+    buttons = [item.label for item in app.button]
+    assert any("Public read-only demo" in item for item in markdown)
+    assert any("synthetic" in item.lower() for item in markdown)
+    assert any("final written editorial greenlight" in item.lower() for item in buttons)
+    assert "Upload and index" not in buttons
+    assert "Index webpage" not in buttons
+    assert not any(item.startswith("Re-index") or item == "Delete" for item in buttons)
