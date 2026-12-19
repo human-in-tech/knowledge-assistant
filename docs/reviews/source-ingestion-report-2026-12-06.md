@@ -1,5 +1,7 @@
 # Local Folder Import: Synthetic Corpus Dry-Run
 
+> **Historical corpus note:** This report covers the older fictional consultancy corpus. It is not the current Fablepoint demo corpus.
+
 **Date:** 2026-12-06  
 **Scope:** Existing fictional consultancy corpus in `evaluation/fixtures/consultancy/`  
 **Mode:** Dry run only; no database writes or model-provider calls

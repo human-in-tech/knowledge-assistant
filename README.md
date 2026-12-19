@@ -2,6 +2,15 @@
 
 A citation-grounded knowledge assistant with two configured profiles: a full-featured local workspace and a read-only public demo. Both use the same application code; the demo runs against its own database seeded with synthetic documents.
 
+## Project evaluation
+
+- **Live demo:** [Open the deployed app](https://web-production-766a8449.up.railway.app/)
+- **Walkthrough video:** [Watch the demo walkthrough](https://drive.google.com/file/d/1xCKHl9BmSCCgAWCRvgziiod3cbDeB9_X/view?usp=drive_link)
+- **Project files:** [Google Drive folder](https://drive.google.com/drive/folders/1SZ2dMaRzId7rQMkgNHPTRlm3uIMz2C_y)
+- **Navigation guides:** [PDF](docs/project-evaluation-guide.pdf) | [Markdown](docs/project-evaluation-guide.md)
+
+The public app is a read-only demo using the fictional Fablepoint corpus and runs on Railway Free. The service may sleep when idle; the walkthrough is the quickest way to see the intended user flow.
+
 ## Requirements
 
 - Python 3.11 or newer (the container image uses Python 3.12).
@@ -14,7 +23,7 @@ In Windows PowerShell:
 
 ```powershell
 Copy-Item .env.example .env
-#This is only to be copied when you're running it for the first time btw
+# Copy this file once when creating the local environment.
 # Keep APP_MODE=local for the editable local workspace.
 # Set OPENROUTER_API_KEY in .env (or configure Gemini and LLM_PROVIDER=gemini)
 docker compose up -d db
@@ -36,11 +45,13 @@ Port 5433 speaks PostgreSQL's database protocol, not HTTP, so opening it in a br
 
 `APP_MODE` accepts `local` or `demo`. If it is missing, the API starts in the read-only `demo` profile. Local developers should explicitly set `APP_MODE=local`. A public demo must use `APP_MODE=demo`, a distinct `DATABASE_URL`, and only the synthetic corpus. The API rejects upload, URL-ingest, re-index, and delete requests in demo mode; hiding those controls in Streamlit is only a usability layer. There is no authentication or multi-user access control.
 
-For a public demo deployment, configure `API_URL` in the Streamlit service to reach the API service and set `APP_MODE=demo` in both services. Keep the demo database separate from local data. The demo allows a shared maximum of `DEMO_DAILY_QUERY_LIMIT` requests per UTC day (default 40); failed generation attempts count toward this cap. Set it below the configured provider's current free allowance before launch. This code configuration does not deploy or expose a public service by itself.
+The deployed demo is available at [the live app](https://web-production-766a8449.up.railway.app/). Its shared daily query cap defaults to `DEMO_DAILY_QUERY_LIMIT=40`; the active value is configured in Railway, and failed generation attempts count toward the cap. Keep the demo database separate from local data and provider credentials in the host's secret store. The public demo has no authentication or multi-user access control.
 
-See [`docs/public-demo-mode.md`](docs/public-demo-mode.md) for the current profile split, corpus seed, local-data backup, and deployment boundary.
+For a separate deployment, configure `API_URL` in the Streamlit service, set `APP_MODE=demo` in both services, and seed a dedicated synthetic-only database. Repository settings describe how to run the service; they do not deploy or expose it by themselves.
 
-See [`docs/railway-deployment.md`](docs/railway-deployment.md) for the prepared Railway service topology, environment variables, private-network setup, first-time corpus seed, and launch checks. Deployment has not been published.
+See [`docs/public-demo-mode.md`](docs/public-demo-mode.md) for the current profile split, demo corpus, and access boundaries.
+
+See [`docs/railway-deployment.md`](docs/railway-deployment.md) for the Railway service topology, environment variables, private-network setup, corpus seed procedure, and health checks.
 
 ## Supported ingestion
 

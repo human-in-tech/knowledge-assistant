@@ -1,9 +1,12 @@
 # Railway Public Demo Deployment
 
-**Status:** Deployment preparation only. No service has been published.
-**Updated:** 2026-12-19
+**Status:** Public demo deployed at [https://web-production-766a8449.up.railway.app/](https://web-production-766a8449.up.railway.app/).
+**Updated:** 2026-12-20
+**Walkthrough:** [Watch the demo video](https://drive.google.com/file/d/1xCKHl9BmSCCgAWCRvgziiod3cbDeB9_X/view?usp=drive_link)
 
-## Target topology
+This guide records the Railway topology and operating procedure for the public demo. Confirm live service variables and resource settings in Railway before changing or redeploying the services.
+
+## Service topology
 
 Use one Railway project and environment with three services:
 
@@ -15,14 +18,14 @@ Use one Railway project and environment with three services:
 
 The demo API remains in `APP_MODE=demo`; its API routes enforce read-only access. The Streamlit service communicates with the API over Railway's private network. Do not add a public domain to the API or database.
 
-Railway's Free plan currently provides up to three services, 0.5 GB RAM per service, and $5 of monthly usage without a credit card. Services sleep when idle and stop when the included usage is exhausted. This is a $0 capped demo, not an always-on service with an uptime guarantee. See [Railway's Free plan](https://docs.railway.com/pricing/free-plan).
+The deployed project uses Railway's Free plan. It includes up to three services, 0.5 GB RAM per service, and $5 of resource usage per month without a credit card. Services sleep when idle and stop when the monthly usage allowance is exhausted, so the app may take time to wake and is not always-on. Monitor project usage in Railway. See [Railway's Free plan](https://docs.railway.com/pricing/free-plan).
 
-## Release preflight
+## Build and redeployment checks
 
 - Publish only reviewed source files and the synthetic Fablepoint corpus.
 - Never commit `.env`, API keys, database archives, uploads, local database files, or cached model weights. `.dockerignore` excludes environment files, local data, prior evaluation reports, and non-demo fixtures from image builds.
 - The database must be created on Railway and seeded from the corpus files included in the API image. The local database is not the deployment database.
-- The API loads `sentence-transformers/all-MiniLM-L6-v2`. Its memory use must be checked against Railway's 0.5 GB service limit before public launch. If the API exceeds this limit, stop and choose a zero-cost-compatible optimization or another host before publishing.
+- The API loads `sentence-transformers/all-MiniLM-L6-v2`. Monitor its memory use against the active service limit. The Free plan currently allows 0.5 GB RAM per service; if memory approaches the limit, optimize or choose a larger service before redeployment.
 
 ## Repository service settings
 
@@ -38,7 +41,7 @@ For `api`:
 For `web`:
 
 - Dockerfile path: `Dockerfile.frontend`
-- Generate a Railway public domain after the service is configured.
+- Keep the web service's public domain as the only public entry point; the API and database should remain private.
 - Health check path: `/_stcore/health`
 
 Railway supports a per-service Dockerfile path through `RAILWAY_DOCKERFILE_PATH`. Private services can be reached using their `*.railway.internal` name and listening port. See [Dockerfile configuration](https://docs.railway.com/builds/dockerfiles) and [private networking](https://docs.railway.com/networking/private-networking).
@@ -77,7 +80,7 @@ This imports the 12 synthetic source files packaged in the API image and uses th
 
 Railway's `railway ssh` command requires the Railway CLI, an authenticated account, and a registered SSH key. See [Railway SSH](https://docs.railway.com/cli/ssh).
 
-## Launch checklist
+## Deployed service health checks
 
 1. Confirm API health returns `status=ok` and `database=connected`.
 2. Confirm `/capabilities` returns `app_mode=demo` and `can_manage_documents=false`.
@@ -85,6 +88,6 @@ Railway's `railway ssh` command requires the Railway CLI, an authenticated accou
 4. Confirm upload, URL ingest, delete, and re-index calls return HTTP 403.
 5. Confirm API and PostgreSQL have no public domains; open only the Streamlit URL.
 6. Test one query after idle sleep and inspect service memory and deployment logs.
-7. Keep OpenRouter on free-only model routing. A free OpenRouter account currently has a 50-request daily limit; the application's 40-attempt cap is safe only if each visitor query maps to one provider request. Failed provider calls may still consume provider quota. See [OpenRouter pricing and limits](https://openrouter.ai/pricing).
+7. Keep the application query cap below the provider's active quota and inspect provider usage after queries. Provider limits and model routing can change; use the provider dashboard for current values.
 
 The public demo is unauthenticated and uses a shared daily quota. Keep synthetic documents only in its database. The local workspace and its database remain separate.

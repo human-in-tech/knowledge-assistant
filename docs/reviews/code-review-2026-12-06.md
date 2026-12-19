@@ -1,5 +1,7 @@
 # Code Review Report — 2026-12-06
 
+> **Historical review snapshot.** Findings describe the code as reviewed on 2026-12-06 and are not a current assessment. The consultancy metrics below use the previous 15-document corpus, not the current Fablepoint demo. See the [current project evaluation guide](../project-evaluation-guide.md) for current scope and navigation.
+
 ## Executive Summary
 
 This review covers the current working tree of the Enterprise GenAI Knowledge Assistant. It is a Python modular monolith with FastAPI, Streamlit, PostgreSQL/pgvector, synchronous document ingestion, retrieval and generation services, and separate evaluation scripts. The boundaries are generally understandable and the existing tests exercise important domain behavior. The most important follow-ups concern webpage ingestion safety, cleanup consistency after document deletion, configuration defaults for the Compose API service, and list endpoint query growth.

@@ -2,7 +2,9 @@
 
 **Date:** 2026-12-06  
 **Scope:** Single-user local demo; folder import approved; multi-user roles deferred  
-**Status:** Implemented and verified; awaiting user review of the checkpoint
+**Status:** Historical implementation review; verification reflects the dated snapshot below.
+
+> **Corpus note:** The 21/60 checkpoint and 15-file consultancy references in this report belong to the previous evaluation corpus. They are not results for the current 12-document Fablepoint demo.
 
 ## Alignment with the original project phases
 

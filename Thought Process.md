@@ -1,5 +1,17 @@
 # Enterprise GenAI Knowledge Assistant — Working Notes
 
+## Current submission snapshot — 2026-12-20
+
+- **Live app:** [Open the deployed read-only demo](https://web-production-766a8449.up.railway.app/)
+- **Walkthrough:** [Watch the demo video](https://drive.google.com/file/d/1xCKHl9BmSCCgAWCRvgziiod3cbDeB9_X/view?usp=drive_link)
+- **Project files:** [Google Drive folder](https://drive.google.com/drive/folders/1SZ2dMaRzId7rQMkgNHPTRlm3uIMz2C_y)
+- **Source:** [GitHub repository](https://github.com/human-in-tech/knowledge-assistant)
+- The deployed Railway service uses the Free plan; it may sleep when idle and stops when the monthly usage allowance is exhausted.
+- The current guided demo uses 12 synthetic Fablepoint documents. It is separate from the older consultancy evaluation corpus.
+- The 21/60 checkpoint and saved consultancy metrics below were produced with a previous 15-document corpus. They are retained as historical development evidence and do not measure answer quality on the current Fablepoint demo.
+- Entries below are chronological snapshots; statements such as “deployment remains unprovisioned” describe the state when that entry was written. See the README and project evaluation guide for current navigation.
+
+
 ## Session summary — 2026-11-15
 
 ### Goal
@@ -219,9 +231,18 @@ Build a learning-oriented, local knowledge assistant that can ingest varied mock
 
 ### Public deployment preparation — 2026-12-19
 
+> Historical snapshot: this entry records deployment preparation before the public service was provisioned and before the repository was pushed. Its status statements are preserved as a record of that date; the current app and walkthrough links are in the submission snapshot above.
+
 - Started the guided deployment setup with a read-only release preflight. No API-key pattern was found in tracked project files or committed Git history. The ignored `.env` was not included in that scan; the user confirms the OpenRouter key is configured there. The working tree contained 64 modified or untracked entries at that checkpoint; no files were staged, committed, or published.
 - Confirmed the existing root Dockerfile only builds FastAPI, while the Streamlit frontend needs its own image and Railway port binding. Added a frontend Dockerfile, made the API listen on Railway's `PORT` while retaining local port 8000 by default, and added a Docker ignore list that excludes secrets, local data, prior evaluation reports, and unrelated corpora from image builds.
 - Normalized standard `postgres://` and `postgresql://` URLs to the installed psycopg 3 SQLAlchemy driver, so Railway's generated database URL works without exposing or rewriting its credentials.
 - Added `docs/railway-deployment.md` with the three-service topology, internal-only API/database, Railway variables, one-time private-network corpus seed command, resource and free-tier limits, and launch checks. Packaged only the 12-document Fablepoint synthetic corpus in the API image for that seed step.
 - No Railway account was connected, no GitHub repository was created or pushed, no cloud services or database were provisioned, and no test suite or LLM calls were run. The 0.5 GB Railway service memory limit remains a go/no-go check for the local Sentence Transformers API image before public launch.
 - The user supplied the public repository URL. Confirmed the GitHub repository is empty with a `main` default branch and added the URL as the local `origin`; no fetch, commit, or push has occurred. The key remains in the ignored local `.env`.
+
+
+### Public demo and evaluation guide — 2026-12-20
+
+- The public read-only Railway demo is available at https://web-production-766a8449.up.railway.app/ and the recorded walkthrough is available at https://drive.google.com/file/d/1xCKHl9BmSCCgAWCRvgziiod3cbDeB9_X/view?usp=drive_link. Project files are collected at https://drive.google.com/drive/folders/1SZ2dMaRzId7rQMkgNHPTRlm3uIMz2C_y.
+- Updated the README and deployment notes to link to the deployed experience. Added a Markdown project evaluation guide and matching PDF navigation guide.
+- Preserved the older 21/60 consultancy evaluation and labeled it as a previous-corpus checkpoint. No scored end-to-end answer-quality result is claimed for the current 12-document Fablepoint demo corpus.

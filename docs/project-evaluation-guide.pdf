@@ -1,0 +1,194 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [9 0 R 20 0 R] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 3899 >>
+stream
+q 0.965 0.969 0.945 rg 0 0 612 792 re f Q
+q 0.105 0.180 0.135 rg 0 574 612 218 re f Q
+BT /F2 8 Tf 0.760 0.860 0.760 rg 1 0 0 1 42 752 Tm (PROJECT EVALUATION GUIDE  |  20 DECEMBER 2026) Tj ET
+BT /F2 30 Tf 1.000 1.000 1.000 rg 1 0 0 1 42 704 Tm (Enterprise GenAI) Tj ET
+BT /F2 30 Tf 1.000 1.000 1.000 rg 1 0 0 1 42 668 Tm (Knowledge Assistant) Tj ET
+BT /F1 11 Tf 0.880 0.920 0.870 rg 1 0 0 1 42 630 Tm (Citation-grounded question answering over a synthetic document set.) Tj ET
+BT /F1 10 Tf 0.800 0.870 0.810 rg 1 0 0 1 42 612 Tm (Railway Free can sleep while idle; allow time for it to wake, or watch the walkthrough.) Tj ET
+q 1.000 1.000 1.000 rg 42 516 126 66 re f Q
+BT /F2 7 Tf 0.190 0.340 0.230 rg 1 0 0 1 52 559 Tm (LIVE DEMO) Tj ET
+BT /F2 9 Tf 0.150 0.200 0.170 rg 1 0 0 1 52 538 Tm (Open the app) Tj ET
+q 1.000 1.000 1.000 rg 176 516 126 66 re f Q
+BT /F2 7 Tf 0.190 0.340 0.230 rg 1 0 0 1 186 559 Tm (WALKTHROUGH) Tj ET
+BT /F2 9 Tf 0.150 0.200 0.170 rg 1 0 0 1 186 538 Tm (Watch the video) Tj ET
+q 1.000 1.000 1.000 rg 310 516 126 66 re f Q
+BT /F2 7 Tf 0.190 0.340 0.230 rg 1 0 0 1 320 559 Tm (SOURCE) Tj ET
+BT /F2 9 Tf 0.150 0.200 0.170 rg 1 0 0 1 320 538 Tm (GitHub repository) Tj ET
+q 1.000 1.000 1.000 rg 444 516 126 66 re f Q
+BT /F2 7 Tf 0.190 0.340 0.230 rg 1 0 0 1 454 559 Tm (PROJECT FILES) Tj ET
+BT /F2 9 Tf 0.150 0.200 0.170 rg 1 0 0 1 454 538 Tm (Google Drive folder) Tj ET
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 42 483 Tm (FOLLOW THE DEMO) Tj ET
+q 0.930 0.950 0.910 rg 42 421 528 52 re f Q
+q 0.880 0.920 0.860 rg 54 432 30 30 re f Q
+BT /F2 9 Tf 0.190 0.340 0.230 rg 1 0 0 1 61 443 Tm (01) Tj ET
+BT /F2 10 Tf 0.150 0.200 0.170 rg 1 0 0 1 98 450 Tm (Open the read-only demo and review the synthetic document list.) Tj ET
+q 0.930 0.950 0.910 rg 42 356 528 52 re f Q
+q 0.880 0.920 0.860 rg 54 367 30 30 re f Q
+BT /F2 9 Tf 0.190 0.340 0.230 rg 1 0 0 1 61 378 Tm (02) Tj ET
+BT /F2 10 Tf 0.150 0.200 0.170 rg 1 0 0 1 98 385 Tm (Ask a suggested question, or choose a document and ask your own.) Tj ET
+q 0.930 0.950 0.910 rg 42 291 528 52 re f Q
+q 0.880 0.920 0.860 rg 54 302 30 30 re f Q
+BT /F2 9 Tf 0.190 0.340 0.230 rg 1 0 0 1 61 313 Tm (03) Tj ET
+BT /F2 10 Tf 0.150 0.200 0.170 rg 1 0 0 1 98 320 Tm (Expand a citation to inspect its passage; note when the system abstains.) Tj ET
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 42 254 Tm (WHAT HAPPENS TO A QUESTION) Tj ET
+q 1.000 1.000 1.000 rg 42 170 96 58 re f Q
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 50 207 Tm (Document) Tj ET
+BT /F1 6.9 Tf 0.150 0.200 0.170 rg 1 0 0 1 50 188 Tm (PDF / DOCX / MD / TXT) Tj ET
+q 0.190 0.340 0.230 RG 1.2 w 139 199 m 148 199 l S Q
+q 1.000 1.000 1.000 rg 150 170 96 58 re f Q
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 158 207 Tm (Prepare) Tj ET
+BT /F1 6.9 Tf 0.150 0.200 0.170 rg 1 0 0 1 158 188 Tm (Extract + chunk) Tj ET
+q 0.190 0.340 0.230 RG 1.2 w 247 199 m 256 199 l S Q
+q 1.000 1.000 1.000 rg 258 170 96 58 re f Q
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 266 207 Tm (Index) Tj ET
+BT /F1 6.9 Tf 0.150 0.200 0.170 rg 1 0 0 1 266 188 Tm (Embeddings + pgvector) Tj ET
+q 0.190 0.340 0.230 RG 1.2 w 355 199 m 364 199 l S Q
+q 1.000 1.000 1.000 rg 366 170 96 58 re f Q
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 374 207 Tm (Retrieve) Tj ET
+BT /F1 6.9 Tf 0.150 0.200 0.170 rg 1 0 0 1 374 188 Tm (Relevant evidence) Tj ET
+q 0.190 0.340 0.230 RG 1.2 w 463 199 m 472 199 l S Q
+q 1.000 1.000 1.000 rg 474 170 96 58 re f Q
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 482 207 Tm (Respond) Tj ET
+BT /F1 6.9 Tf 0.150 0.200 0.170 rg 1 0 0 1 482 188 Tm (Citations / abstain) Tj ET
+BT /F1 8 Tf 0.360 0.420 0.370 rg 1 0 0 1 42 145 Tm (Streamlit UI  |  FastAPI  |  Sentence Transformers  |  PostgreSQL + pgvector  |  LLM provider) Tj ET
+q 0.780 0.820 0.780 RG 0.8 w 42 56 m 570 56 l S Q
+BT /F1 7.5 Tf 0.360 0.420 0.370 rg 1 0 0 1 42 37 Tm (Implementation map and evaluation context on page 2. PDF links are clickable.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Annot /Subtype /Link /Rect [42 516 168 582] /Border [0 0 0] /A << /S /URI /URI (https://web-production-766a8449.up.railway.app/) >> >>
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /Rect [176 516 302 582] /Border [0 0 0] /A << /S /URI /URI (https://drive.google.com/file/d/1xCKHl9BmSCCgAWCRvgziiod3cbDeB9_X/view?usp=drive_link) >> >>
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [310 516 436 582] /Border [0 0 0] /A << /S /URI /URI (https://github.com/human-in-tech/knowledge-assistant) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [444 516 570 582] /Border [0 0 0] /A << /S /URI /URI (https://drive.google.com/drive/folders/1SZ2dMaRzId7rQMkgNHPTRlm3uIMz2C_y) >> >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R /Annots [5 0 R 6 0 R 7 0 R 8 0 R] >>
+endobj
+10 0 obj
+<< /Length 3799 >>
+stream
+q 0.965 0.969 0.945 rg 0 0 612 792 re f Q
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 42 752 Tm (IMPLEMENTATION AND EVIDENCE) Tj ET
+BT /F2 24 Tf 0.105 0.180 0.135 rg 1 0 0 1 42 718 Tm (Inspect the build) Tj ET
+BT /F1 9 Tf 0.360 0.420 0.370 rg 1 0 0 1 42 698 Tm (Use these entry points to follow one request from screen to cited response.) Tj ET
+BT /F2 7 Tf 0.190 0.340 0.230 rg 1 0 0 1 52 674 Tm (REPOSITORY ENTRY) Tj ET
+BT /F2 7 Tf 0.190 0.340 0.230 rg 1 0 0 1 232 674 Tm (WHAT TO INSPECT) Tj ET
+q 1.000 1.000 1.000 rg 42 630 528 30 re f Q
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 52 640 Tm (frontend/app.py) Tj ET
+BT /F1 7.7 Tf 0.150 0.200 0.170 rg 1 0 0 1 232 640 Tm (Streamlit flow, question choices, citation expanders) Tj ET
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 52 606 Tm (app/api/routes.py) Tj ET
+BT /F1 7.7 Tf 0.150 0.200 0.170 rg 1 0 0 1 232 606 Tm (API operations and server-side demo mutation guard) Tj ET
+q 1.000 1.000 1.000 rg 42 562 528 30 re f Q
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 52 572 Tm (app/retrieval/service.py) Tj ET
+BT /F1 7.7 Tf 0.150 0.200 0.170 rg 1 0 0 1 232 572 Tm (Query variants, vector search, evidence-term filtering) Tj ET
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 52 538 Tm (app/rag/pipeline.py) Tj ET
+BT /F1 7.7 Tf 0.150 0.200 0.170 rg 1 0 0 1 232 538 Tm (Retrieval-to-answer orchestration and abstention path) Tj ET
+q 1.000 1.000 1.000 rg 42 494 528 30 re f Q
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 52 504 Tm (app/generation/service.py) Tj ET
+BT /F1 7.7 Tf 0.150 0.200 0.170 rg 1 0 0 1 232 504 Tm (Evidence-only prompt and citation-reference validation) Tj ET
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 52 470 Tm (docs/architecture.md) Tj ET
+BT /F1 7.7 Tf 0.150 0.200 0.170 rg 1 0 0 1 232 470 Tm (Component boundaries and reliability notes) Tj ET
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 42 420 Tm (RECORDED IMPLEMENTATION CHECKS) Tj ET
+q 0.930 0.950 0.910 rg 42 334 528 70 re f Q
+BT /F2 9 Tf 0.150 0.200 0.170 rg 1 0 0 1 56 383 Tm (Project log, 2026-12-19 \(not rerun for this guide\):) Tj ET
+BT /F1 8.4 Tf 0.150 0.200 0.170 rg 1 0 0 1 56 365 Tm (84 unit tests, 4 PostgreSQL integration tests, 3 Streamlit UI tests passed.) Tj ET
+BT /F1 8.4 Tf 0.150 0.200 0.170 rg 1 0 0 1 56 347 Tm (Demo smoke checks observed 12 documents and HTTP 403 for corpus mutations.) Tj ET
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 42 308 Tm (HISTORICAL EVALUATION CONTEXT) Tj ET
+q 1.000 1.000 1.000 rg 42 222 528 70 re f Q
+BT /F2 8.4 Tf 0.150 0.200 0.170 rg 1 0 0 1 56 271 Tm (The 21/60 checkpoint belongs to the previous 15-document consultancy corpus.) Tj ET
+BT /F1 8.1 Tf 0.150 0.200 0.170 rg 1 0 0 1 56 253 Tm (It does not score the current 12-document Fablepoint demo.) Tj ET
+BT /F1 8.1 Tf 0.150 0.200 0.170 rg 1 0 0 1 56 235 Tm (No scored end-to-end quality benchmark is recorded for the current corpus.) Tj ET
+BT /F2 8 Tf 0.190 0.340 0.230 rg 1 0 0 1 42 193 Tm (SCOPE AND LIMITS) Tj ET
+BT /F1 8.2 Tf 0.150 0.200 0.170 rg 1 0 0 1 42 170 Tm (The public demo uses synthetic data and is read-only. It has no authentication,) Tj ET
+BT /F1 8.2 Tf 0.150 0.200 0.170 rg 1 0 0 1 42 154 Tm (multi-user access control, or document-level permissions. The shared query cap) Tj ET
+BT /F1 8.2 Tf 0.150 0.200 0.170 rg 1 0 0 1 42 138 Tm (limits usage; it is not an identity or access-control feature.) Tj ET
+q 0.780 0.820 0.780 RG 0.8 w 42 92 m 570 92 l S Q
+BT /F2 7.5 Tf 0.360 0.420 0.370 rg 1 0 0 1 42 72 Tm (More detail:) Tj ET
+BT /F2 7.5 Tf 0.190 0.340 0.230 rg 1 0 0 1 94 72 Tm (README) Tj ET
+BT /F2 7.5 Tf 0.190 0.340 0.230 rg 1 0 0 1 144 72 Tm (Architecture) Tj ET
+BT /F2 7.5 Tf 0.190 0.340 0.230 rg 1 0 0 1 214 72 Tm (Evaluation guide) Tj ET
+BT /F1 7.5 Tf 0.360 0.420 0.370 rg 1 0 0 1 42 37 Tm (Dated project logs and historical evaluation results are preserved for context.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 630 224 660] /Border [0 0 0] /A << /S /URI /URI (https://github.com/human-in-tech/knowledge-assistant/blob/main/frontend/app.py) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 596 224 626] /Border [0 0 0] /A << /S /URI /URI (https://github.com/human-in-tech/knowledge-assistant/blob/main/app/api/routes.py) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 562 224 592] /Border [0 0 0] /A << /S /URI /URI (https://github.com/human-in-tech/knowledge-assistant/blob/main/app/retrieval/service.py) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 528 224 558] /Border [0 0 0] /A << /S /URI /URI (https://github.com/human-in-tech/knowledge-assistant/blob/main/app/rag/pipeline.py) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 494 224 524] /Border [0 0 0] /A << /S /URI /URI (https://github.com/human-in-tech/knowledge-assistant/blob/main/app/generation/service.py) >> >>
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 460 224 490] /Border [0 0 0] /A << /S /URI /URI (https://github.com/human-in-tech/knowledge-assistant/blob/main/docs/architecture.md) >> >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [90 67 136 80] /Border [0 0 0] /A << /S /URI /URI (https://github.com/human-in-tech/knowledge-assistant/blob/main/README.md) >> >>
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Link /Rect [140 67 206 80] /Border [0 0 0] /A << /S /URI /URI (https://github.com/human-in-tech/knowledge-assistant/blob/main/docs/architecture.md) >> >>
+endobj
+19 0 obj
+<< /Type /Annot /Subtype /Link /Rect [210 67 294 80] /Border [0 0 0] /A << /S /URI /URI (https://github.com/human-in-tech/knowledge-assistant/blob/main/docs/project-evaluation-guide.md) >> >>
+endobj
+20 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 10 0 R /Annots [11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R] >>
+endobj
+21 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 22
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000000278 00000 n 
+0000004228 00000 n 
+0000004388 00000 n 
+0000004587 00000 n 
+0000004753 00000 n 
+0000004939 00000 n 
+0000005109 00000 n 
+0000008960 00000 n 
+0000009152 00000 n 
+0000009346 00000 n 
+0000009547 00000 n 
+0000009743 00000 n 
+0000009945 00000 n 
+0000010142 00000 n 
+0000010326 00000 n 
+0000010522 00000 n 
+0000010730 00000 n 
+0000010941 00000 n 
+trailer
+<< /Size 22 /Root 21 0 R >>
+startxref
+10991
+%%EOF
